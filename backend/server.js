@@ -9,6 +9,7 @@ import routes from './routes/index.js';
 import * as seo from './controllers/seoController.js';
 import { notFound, errorHandler } from './middleware/error.js';
 import { imagesDir } from './middleware/upload.js';
+import { Analytics } from "@vercel/analytics/next";
 
 const app = express();
 

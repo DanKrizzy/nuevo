@@ -9,5 +9,8 @@
     "dev:frontend": "npm --prefix frontend run dev",
     "build": "npm --prefix frontend run build",
     "seed": "npm --prefix backend run seed"
+  },
+  "dependencies": {
+    "@vercel/analytics": "^2.0.1"
   }
 }
