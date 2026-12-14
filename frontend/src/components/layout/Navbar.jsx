@@ -302,6 +302,9 @@ export default function Navbar() {
                   </NavLink>
                 </motion.div>
               ))}
+              <p className="mt-8 shrink-0 border-t border-forest-900/10 pt-4 text-xs leading-6 text-charcoal/45">
+                Urugo is a demonstration marketplace. Seeded listings are illustrative and clearly marked.
+              </p>
             </nav>
 
             <div className="mt-6 flex shrink-0 items-center gap-2">
@@ -343,10 +346,6 @@ export default function Navbar() {
                 </>
               )}
             </div>
-
-            <p className="mt-8 shrink-0 text-xs leading-6 text-charcoal/45">
-              Urugo is a demonstration marketplace. Seeded listings are illustrative and clearly marked.
-            </p>
           </motion.div>
         )}
       </AnimatePresence>
