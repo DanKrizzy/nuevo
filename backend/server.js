@@ -65,7 +65,7 @@ const start = async () => {
       await sequelize.sync();
       console.log('✓ Models synced');
     }
-    app.listen(env.port, () => {
+    app.listen(env.port, '0.0.0.0', () => {
       console.log(`✓ Urugo API listening on http://localhost:${env.port}/api`);
     });
   } catch (error) {
