@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#16372d"/>
+      <stop offset="1" stop-color="#265441"/>
+    </linearGradient>
+    <pattern id="p" width="80" height="80" patternUnits="userSpaceOnUse">
+      <path d="M0 60l20-20 20 20 20-20 20 20" fill="none" stroke="#C6A15B" stroke-opacity=".18" stroke-width="2"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="800" fill="url(#g)"/>
+  <rect width="1200" height="800" fill="url(#p)"/>
+  <g fill="none" stroke="#C6A15B" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M500 470V330l100-84 100 84v140"/>
+    <path d="M550 380l40 40 40-72 40 72 40-40"/>
+  </g>
+  <text x="600" y="560" text-anchor="middle" font-family="Georgia, serif" font-size="44" fill="#F8F5EE" letter-spacing="8">URUGO</text>
+  <text x="600" y="600" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#C6A15B" letter-spacing="5">IMAGE UNAVAILABLE</text>
+</svg>
