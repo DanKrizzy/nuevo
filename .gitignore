@@ -13,3 +13,11 @@ backend/uploads/documents/*
 backend/database.sqlite
 .vscode/
 .idea/
+
+.env
+.env.*
+!.env.example
+
+.env
+.env.*
+!.env.example
