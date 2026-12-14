@@ -17,14 +17,15 @@ const env = {
   siteUrl: (process.env.PUBLIC_SITE_URL || process.env.CLIENT_URL || 'http://localhost:5173').replace(/\/$/, ''),
   publicApiUrl: (process.env.PUBLIC_API_URL || 'http://localhost:5000').replace(/\/$/, ''),
   isProduction: process.env.NODE_ENV === 'production',
-  db: {
-    host: process.env.DB_HOST || '127.0.0.1',
-    port: Number(process.env.DB_PORT || 3306),
-    name: process.env.DB_NAME || 'urugo',
-    user: process.env.DB_USER || 'root',
-    password: process.env.DB_PASSWORD || '',
-    sync: toBool(process.env.DB_SYNC, false),
-  },
+db: {
+  host: process.env.DB_HOST || '127.0.0.1',
+  port: Number(process.env.DB_PORT || 3306),
+  name: process.env.DB_NAME || 'urugo',
+  user: process.env.DB_USER || 'root',
+  password: process.env.DB_PASSWORD || '',
+  sync: toBool(process.env.DB_SYNC, false),
+  ssl: toBool(process.env.DB_SSL, false),
+},
   jwt: {
     secret: process.env.JWT_SECRET || 'dev-only-insecure-secret-change-me',
     expiresIn: process.env.JWT_EXPIRES_IN || '7d',
